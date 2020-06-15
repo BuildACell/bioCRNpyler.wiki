@@ -1,6 +1,6 @@
 If you want to keep up with the developments on the main repo, you need to configure your git accordingly
 
-## Step 1: Add the upstream repository [detailed Tutorial](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/configuring-a-remote-for-a-fork).
+## Step 1: Add the upstream repository ([detailed Tutorial](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/configuring-a-remote-for-a-fork)).
 In your terminal:
 ```terminal
 $ git remote add upstream https://github.com/BuildACell/BioCRNPyler.git
@@ -10,11 +10,12 @@ You can check that you have added upstream correctly:
 $ git remote -v
 ```
 Same steps in [Pycharm](https://www.jetbrains.com/help/pycharm/set-up-a-git-repository.html#add-remote)
+
 Same steps in [VScode](https://stackoverflow.com/questions/43364233/vs-code-connect-to-remote-git-repository-and-push-local-files-to-new-remote-re)
 
 **You need to do this step only once!**
  
-## Step 2: Fetch updates from the main repo [detailed Tutorial](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/syncing-a-fork).
+## Step 2: Fetch updates from the main repo ([detailed Tutorial](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/syncing-a-fork)).
  * Get the updates to your computer
 ```terminal
 $ git fetch upstream

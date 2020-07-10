@@ -21,6 +21,7 @@ If you are planning to edit the core code of the package, please install with a 
 pip install --user -e.
 ```
 
+### virtual environment
 As the best practice, we recommend working inside a virtual environment, like [conda](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html#creating-an-environment-with-commands), [virtualenv](https://packaging.python.org/guides/installing-using-pip-and-virtual-environments/), or [pipenv](https://realpython.com/pipenv-guide/#pipenv-introduction)
 A good explanation for virtual environments in python can be found [here](https://www.youtube.com/watch?v=N5vscPTWKOk).
 

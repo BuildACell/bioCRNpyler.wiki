@@ -4,7 +4,7 @@ At the moment, this package cannot be installed through a package manager's repo
 ### installing BioCRNPyler for the first time
 ```
 mkdir biocrnpyler
-git clone https://github.com/BuildACell/BioCRNPyler.git biocrnpyler
+git clone https://github.com/BuildACell/BioCRNPyler.git .
 cd biocrnpyler
 pip install --user .
 ``` 

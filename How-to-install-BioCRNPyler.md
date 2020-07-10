@@ -26,6 +26,13 @@ As the best practice, we recommend working inside a virtual environment, like [c
 A good explanation for virtual environments in python can be found [here](https://www.youtube.com/watch?v=N5vscPTWKOk).
 
 
+### installing the dev branch
+The dev branch on GitHub contains the latest developments, and you may install it at your own risk!
+```
+pip install git+git://github.com/BuildACell/BioCRNPyler.git@dev
+```
+It is strongly recommended to install experimental code, such as the dev branch, inside a virtual environment! (see above)
+
 
 
 

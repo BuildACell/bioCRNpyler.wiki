@@ -1,4 +1,4 @@
-If you want to keep up with the developments on the main repo, you need to configure your git accordingly
+If you want to keep up with the developments on the main repo, you need to configure your git accordingly.
 
 ## Step 1: Add the upstream repository ([detailed Tutorial](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/configuring-a-remote-for-a-fork)).
 In your terminal:
@@ -31,6 +31,7 @@ $ git merge upstream/master
 > Updating a422352..5fdff0f
 > Fast-forward
 ```
-Git will apply 'Fast-forward' merge if you haven't touched the files on your master branch. Otherwise, you will have a merge conflict, which you have to resolve on your on.
+Git will apply 'Fast-forward' merge if you haven't touched the files on your master branch. Otherwise, you will have a merge conflict, which you have to resolve on your own.
 
 **You need to do this step every time there's a bugfix or you want to contribute to BioCRNPyler**
+

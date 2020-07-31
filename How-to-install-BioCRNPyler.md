@@ -1,15 +1,27 @@
-At the moment, this package cannot be installed through a package manager's repository (PyPI or Conda).  Until then, we suggest the following workflow
 
 
-### installing BioCRNPyler for the first time
+### Installing BioCRNPyler with pip
+BioCRNPyler is available through the Python Package Index (PyPI).
+```
+pip install biocrnpyler
+```
+BioCRNPyler requires [python-libsbml](https://pypi.org/project/python-libsbml/) and [numpy](https://numpy.org/) to be functional. For plotting simulation results, further packages are required (see [setup.py](https://github.com/BuildACell/BioCRNPyler/blob/master/setup.py#L28)). All dependencies are installed by the pip installer automatically. 
+
+
+### Virtual environment
+As the best practice, we recommend working inside a virtual environment, such as a [conda](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html#creating-an-environment-with-commands), [virtualenv](https://packaging.python.org/guides/installing-using-pip-and-virtual-environments/), or [pipenv](https://realpython.com/pipenv-guide/#pipenv-introduction) virtual environment.
+A good explanation for virtual environments in python can be found [here](https://www.youtube.com/watch?v=N5vscPTWKOk).
+
+
+### Installing BioCRNPyler from source
 ```
 mkdir biocrnpyler
 git clone https://github.com/BuildACell/BioCRNPyler.git biocrnpyler
 cd biocrnpyler
 pip install --user .
 ``` 
-### getting an update 
-Given the early stage of the package, we recommend removing BioCRNPyler before installing a new version. (pip update, might not work as the version number might not change between updates)
+#### getting an update 
+When you install from the source, we recommend removing BioCRNPyler before installing a new version. (pip update, might not work as the version number might not change between commits to a GitHub repo)
 
 ```
 pip uninstall biocrnpyler
@@ -21,17 +33,12 @@ If you are planning to edit the core code of the package, please install with a 
 pip install --user -e.
 ```
 
-### virtual environment
-As the best practice, we recommend working inside a virtual environment, like [conda](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html#creating-an-environment-with-commands), [virtualenv](https://packaging.python.org/guides/installing-using-pip-and-virtual-environments/), or [pipenv](https://realpython.com/pipenv-guide/#pipenv-introduction).
-A good explanation for virtual environments in python can be found [here](https://www.youtube.com/watch?v=N5vscPTWKOk).
-
-
-### installing the dev branch
+### Installing the dev branch on GitHub
 The dev branch on GitHub contains the latest developments, and you may install it at your own risk!
 ```
 pip install git+git://github.com/BuildACell/BioCRNPyler.git@dev
 ```
-It is strongly recommended to install experimental code, such as the dev branch, inside a virtual environment! (see above)
+It is strongly recommended to install experimental code, such as the dev branch, inside a virtual environment! 
 
 
 

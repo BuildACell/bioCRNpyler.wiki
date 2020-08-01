@@ -5,7 +5,7 @@ BioCRNPyler is available through the Python Package Index (PyPI).
 ```
 pip install biocrnpyler
 ```
-BioCRNPyler requires [python-libsbml](https://pypi.org/project/python-libsbml/) and [numpy](https://numpy.org/) to be functional. For plotting simulation results, further packages are required (see [setup.py](https://github.com/BuildACell/BioCRNPyler/blob/master/setup.py#L28)). All dependencies are installed by the pip installer automatically. 
+BioCRNPyler only requires [python-libsbml](https://pypi.org/project/python-libsbml/) to be functional. For plotting simulation results, further packages are required such as numpy, matplotlib, bokeh, fa2, and networkx (see [setup.py](https://github.com/BuildACell/BioCRNPyler/blob/master/setup.py#L28)). All dependencies are installed by the pip installer automatically if you run `pip install biocrnpyler[all]`. 
 
 
 ### Virtual environment

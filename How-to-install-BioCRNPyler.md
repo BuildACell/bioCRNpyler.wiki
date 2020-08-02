@@ -25,6 +25,10 @@ git clone https://github.com/BuildACell/BioCRNPyler.git biocrnpyler
 cd biocrnpyler
 pip install --user .
 ``` 
+To install all dependencies: 
+```
+pip install --user .[all]
+```
 #### getting an update 
 When you install from the source, we recommend removing BioCRNPyler before installing a new version. (pip update, might not work as the version number might not change between commits to a GitHub repo)
 
@@ -35,7 +39,7 @@ pip install --user .
 ```
 If you are planning to edit the core code of the package, please install with a ```-e``` option
 ```
-pip install --user -e.
+pip install --user -e .
 ```
 
 ### Installing the dev branch on GitHub

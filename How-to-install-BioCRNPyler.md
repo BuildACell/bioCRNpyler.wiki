@@ -14,7 +14,7 @@ All dependencies (mostly visualization packages) are installed by the pip instal
 Attention! **zsh** users need to pay attention to brackets: [see here](https://stackoverflow.com/questions/30539798/zsh-no-matches-found-requestssecurity)
 
 ### Virtual environment
-As the best practice, we recommend working inside a virtual environment, such as a [conda](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html#creating-an-environment-with-commands), [virtualenv](https://packaging.python.org/guides/installing-using-pip-and-virtual-environments/), or [pipenv](https://realpython.com/pipenv-guide/#pipenv-introduction) virtual environment.
+As a best practice, we recommend working inside a virtual environment, such as a [conda](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html#creating-an-environment-with-commands), [virtualenv](https://packaging.python.org/guides/installing-using-pip-and-virtual-environments/), or [pipenv](https://realpython.com/pipenv-guide/#pipenv-introduction) virtual environment.
 A good explanation for virtual environments in python can be found [here](https://www.youtube.com/watch?v=N5vscPTWKOk).
 
 

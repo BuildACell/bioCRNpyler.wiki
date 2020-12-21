@@ -20,7 +20,7 @@
 - sphinx-apidoc -o source/ ../biocrnpyler 
 - python generate_nblinks.py
 - make.bat clean
-- make.bat HTML
+- make.bat html
 
 
 ## Viewing the documentation
